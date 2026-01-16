@@ -45,7 +45,7 @@ for startups, SMEs, and growing organizations.
 Kyrontron Innovations partners with individuals, startups, and organizations to
 transform ideas into reliable, production-ready software.
 
-📩 **Contact:** kyrontron@gmail.com  
+📩 **Contact:** kyrontron.inc@gmail.com  
 🌍 **Location:** Nigeria (Serving globally)
 
 ---
